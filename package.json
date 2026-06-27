@@ -1,0 +1,43 @@
+{
+  "name": "code-judge",
+  "version": "1.0.0",
+  "description": "A mini LeetCode-style code judge with Docker-based sandboxed execution",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:prod": "node migrate.js && node src/server.js",
+    "migrate": "node migrate.js",
+    "dev": "nodemon src/server.js",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.11.0",
+    "pg": "^8.22.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "docker",
+    "sandboxing",
+    "code-execution",
+    "judge",
+    "leetcode",
+    "rate-limiting"
+  ],
+  "author": "",
+  "license": "MIT"
+}
